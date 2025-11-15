@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Red Hat Display', sans-serif;
+    background-color: hsl(225, 100%, 94%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+.container{
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+    max-width: 450px;
+    overflow: hidden;
+}
+.container img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+.container h1{
+    text-align: center;
+    font-size: 24px;
+    margin: 20px 0;
+    color: hsl(223, 47%, 23%);
+}
+.container p{
+    text-align: center;
+    font-size: 16px;
+    color: hsl(224, 23%, 55%);
+    margin: 0 30px 20px 30px;
+    line-height: 1.5;
+}
+.plan-box{
+    background-color:  hsl(224, 23%, 55%);
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    margin: 0 30px 20px 30px;
+    border-radius: 10px;
+}
+.plan-icon{
+    width: 48px;
+    height: 48px;
+    margin-right: 16px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: hsl(225, 100%, 94%);
+    border-radius: 50%;
+}
+.plan-details h2{
+    font-size: 14px;
+    color:  hsl(223, 47%, 23%);
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+.plan-details p{
+    font-size: 14px;
+    color: hsl(224, 23%, 55%);
+}
+.change-link{
+    margin-left: auto;
+    font-size: 14px;
+    font-weight: 700;
+    color: hsl(245, 75%, 52%);
+    text-decoration: underline;
+    cursor: pointer;
+}
+.change-link:hover{
+    color: hsl(245, 75%, 62%);
+}
+.btn-payment{
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    border: none;
+    width: calc(100% - 60px);
+    margin: 0 30px 20px 30px;
+    padding: 16px;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-payment:hover{
+    background-color: hsl(245, 75%, 62%);
+    box-shadow: 0 8px 15px rgba(245, 101, 101, 0.3);
+    transform: scale(1.02);
+}
+.cancel-link{
+    text-align: center;
+    font-size: 15px;
+    color: hsl(224, 23%, 55%);
+    text-decoration: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+    display: block;
+}
+.cancel-link:hover{
+    color: hsl(224, 23%, 65%);
+}
+.proceed-button{
+    text-align: center;
+    font-size: 15px;
+    color: hsl(224, 23%, 55%);
+    text-decoration: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+    display: block;
+}
+.proceed-button:hover{
+    color: hsl(224, 23%, 65%);
+}
+.cancel-button{
+    text-align: center;
+    font-size: 15px;
+    color: hsl(224, 23%, 55%);
+    text-decoration: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+    display: block;
+}
+.cancel-button:hover{
+    color: hsl(224, 23%, 65%);
+}
